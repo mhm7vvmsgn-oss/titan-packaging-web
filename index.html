@@ -7461,5 +7461,195 @@ body > header .hero-nav {
 
 </style>
 
+<style>
+/* =================================
+   TITAN PACKAGING - RED PREMIUM
+   ================================= */
+
+/* 1. พื้นหลังแดงเลือดหมู */
+html,
+body {
+  background-color: #50000b !important;
+}
+
+body {
+  background-image:
+    radial-gradient(
+      ellipse at 50% 15%,
+      #a90020 0%,
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse at 90% 75%,
+      #a00020 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      145deg,
+      #310006,
+      #790013 50%,
+      #390008
+    ) !important;
+  background-attachment: fixed !important;
+}
+
+/* 2. แสงและลวดลายพื้นหลัง */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 5% 15%,
+      #ff263b44,
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 95% 65%,
+      #ff172c35,
+      transparent 40%
+    ),
+    linear-gradient(
+      155deg,
+      transparent 40%,
+      #ff304022 50%,
+      transparent 60%
+    );
+}
+
+/* 3. จัดเนื้อหาให้อยู่เหนือพื้นหลัง */
+body > header,
+body > main,
+body > .cart-shortcut {
+  position: relative;
+  z-index: 1;
+}
+
+/* 4. กรอบ TITAN สีเขียวตัดทอง */
+body > header .hero-card {
+  position: relative;
+  overflow: visible !important;
+  border: 2px solid #e2ad49 !important;
+  border-radius: 24px !important;
+  background: linear-gradient(
+    135deg,
+    #105b38,
+    #063d28 60%,
+    #12683d
+  ) !important;
+  box-shadow:
+    0 0 12px #ffc85a88,
+    0 8px 25px #18000688 !important;
+}
+
+/* 5. เอฟเฟกต์สีเขียวเดิม */
+body > header .hero-card::before {
+  z-index: 0;
+  opacity: .55;
+}
+
+/* 6. รอยมีดกระแทกและประกายไฟ
+      ไม่มีรูปมีด */
+body > header .hero-card::after {
+  content: "";
+  display: block !important;
+  position: absolute;
+  top: -19px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110px;
+  height: 65px;
+  z-index: 4;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle,
+      #fffbd0 0px,
+      #ffdb65 3px,
+      #ff741d 8px,
+      #e51b12 15px,
+      transparent 34px
+    ),
+    conic-gradient(
+      from 0deg,
+      transparent 0deg 12deg,
+      #ffca58 13deg 15deg,
+      transparent 16deg 42deg,
+      #ff6b26 43deg 45deg,
+      transparent 46deg 83deg,
+      #fff0a0 84deg 86deg,
+      transparent 87deg 135deg,
+      #ff7b28 136deg 138deg,
+      transparent 139deg 185deg,
+      #ffca58 186deg 188deg,
+      transparent 189deg 240deg,
+      #ff6420 241deg 243deg,
+      transparent 244deg 360deg
+    );
+
+  filter: drop-shadow(0 0 8px #ff761d);
+}
+
+/* 7. คงโลโก้และปุ่มเมนู */
+body > header .hero-top,
+body > header .hero-nav {
+  position: relative;
+  z-index: 2;
+}
+
+/* 8. ช่องค้นหาและแผงเนื้อหา */
+main .panel {
+  background: #fff7e9;
+  border: 1px solid #e7c99b;
+  box-shadow: 0 5px 18px #26000655;
+}
+
+/* 9. การ์ดหมวดหมู่สินค้า */
+#categories .category {
+  background: #fff5e6;
+  color: #145536;
+  border: 1px solid #dfbd86;
+  box-shadow: 0 4px 12px #26000633;
+}
+
+#categories .category.active {
+  background: #0c6139;
+  color: #ffffff;
+}
+
+/* 10. แถบตะกร้าสินค้า */
+.cart-shortcut {
+  background: linear-gradient(
+    120deg,
+    #075331,
+    #00351f
+  ) !important;
+  border: 2px solid #d9a441 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 18px #0006;
+}
+
+/* 11. รองรับหน้าจอ iPhone */
+@media (max-width: 560px) {
+  body > header {
+    padding: 12px 10px 8px;
+  }
+
+  body > header .hero-card {
+    border-radius: 23px !important;
+  }
+}
+
+/* 12. รองรับผู้ใช้ที่ลดการเคลื่อนไหว */
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    display: none;
+  }
+}
+</style>
+
 </body>
 </html>
