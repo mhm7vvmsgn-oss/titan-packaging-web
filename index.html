@@ -7549,85 +7549,8 @@ body > header .hero-card::before {
   z-index: 0;
   opacity: .55;
 }
-
-/* 6. รอยมีดกระแทกและประกายไฟ
-      ไม่มีรูปมีด */
-
-/* TITAN - SMALL IMPACT SPARK */
-body > header .hero-card::after {
-  content: "";
-  position: absolute;
-  top: -15px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 105px;
-  height: 65px;
-  display: block;
-  z-index: 4;
-  pointer-events: none;
-
-  background:
-    radial-gradient(
-      circle at 50% 55%,
-      #ffffff 0 2px,
-      #fff7ad 4px,
-      #ffc64a 7px,
-      #ff701e 12px,
-      transparent 25px
-    ),
-    repeating-conic-gradient(
-      from 0deg at 50% 55%,
-      transparent 0deg 16deg,
-      #ffd66b 17deg 18deg,
-      transparent 19deg 36deg
-    );
-
-  filter:
-    drop-shadow(0 0 4px #ffd36a)
-    drop-shadow(0 0 8px #ff6b20);
-}
-
-
-  content: "";
-  display: block !important;
-  position: absolute;
-  top: -19px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 110px;
-  height: 65px;
-  z-index: 4;
-  pointer-events: none;
-
-  background:
-    radial-gradient(
-      circle,
-      #fffbd0 0px,
-      #ffdb65 3px,
-      #ff741d 8px,
-      #e51b12 15px,
-      transparent 34px
-    ),
-    conic-gradient(
-      from 0deg,
-      transparent 0deg 12deg,
-      #ffca58 13deg 15deg,
-      transparent 16deg 42deg,
-      #ff6b26 43deg 45deg,
-      transparent 46deg 83deg,
-      #fff0a0 84deg 86deg,
-      transparent 87deg 135deg,
-      #ff7b28 136deg 138deg,
-      transparent 139deg 185deg,
-      #ffca58 186deg 188deg,
-      transparent 189deg 240deg,
-      #ff6420 241deg 243deg,
-      transparent 244deg 360deg
-    );
-
-  filter: drop-shadow(0 0 8px #ff761d);
-}
-
+background: none !important;
+filter: none !important;
 /* 7. คงโลโก้และปุ่มเมนู */
 body > header .hero-top,
 body > header .hero-nav {
