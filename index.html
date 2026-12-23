@@ -7553,39 +7553,47 @@ body > header .hero-card::before {
 /* 6. รอยมีดกระแทกและประกายไฟ
       ไม่มีรูปมีด */
 
-/* TITAN - IMPACT SPARK EFFECT */
+/* TITAN - SMALL IMPACT SPARK */
 body > header .hero-card::after {
   content: "";
-  display: block !important;
   position: absolute;
-  top: -30px;
+  top: -15px;
   left: 50%;
   transform: translateX(-50%);
-  width: 180px;
-  height: 110px;
-  z-index: 10;
+  width: 105px;
+  height: 65px;
+  display: block;
+  z-index: 4;
   pointer-events: none;
 
   background:
     radial-gradient(
       circle at 50% 55%,
       #ffffff 0 2px,
-      #fff9b0 5px,
-      #ffca45 10px,
-      #ff681c 18px,
-      transparent 38px
+      #fff7ad 4px,
+      #ffc64a 7px,
+      #ff701e 12px,
+      transparent 25px
     ),
     repeating-conic-gradient(
       from 0deg at 50% 55%,
-      transparent 0deg 9deg,
-      #fff0a0 10deg 11deg,
-      transparent 12deg 22deg
+      transparent 0deg 16deg,
+      #ffd66b 17deg 18deg,
+      transparent 19deg 36deg
     );
 
   filter:
-    drop-shadow(0 0 5px #fff1a0)
-    drop-shadow(0 0 12px #ff8a22);
+    drop-shadow(0 0 4px #ffd36a)
+    drop-shadow(0 0 8px #ff6b20);
+
+  clip-path: polygon(
+    50% 0%, 56% 35%, 100% 15%,
+    65% 48%, 95% 75%, 58% 60%,
+    50% 100%, 42% 60%, 5% 75%,
+    35% 48%, 0% 15%, 44% 35%
+  );
 }
+
 
   content: "";
   display: block !important;
