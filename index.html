@@ -7131,7 +7131,13 @@ area.style.display = "none";
 #jpgRows details {
   margin-bottom: 18px;
 }
-
+/* FIX CART - FLOAT ON IPHONE */
+.cart-shortcut {
+  position: fixed !important;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 9999 !important;
+}
 #jpgRows details button,
 #jpgClear,
 #jpgClose {
